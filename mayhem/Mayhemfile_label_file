@@ -1,0 +1,9 @@
+project: savantenvs/Yolo_Label
+target: label_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/label_file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_label_file
+    libfuzzer: true
+    timeout: 10
